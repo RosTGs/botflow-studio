@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "nodes": [
+    {"id":"welcome","position":{"x":20,"y":30},"data":{"message":"Добро пожаловать в мастерскую!","isEntrypoint":true,"keyboard":[["Начать"]]}},
+    {"id":"ticket","position":{"x":100,"y":200},"data":{"message":"Попробуйте тестовую оплату.","payment":{"provider":"sandbox","title":"Билет в мастерскую","amount":100,"currency":"RUB"}}},
+    {"id":"finish","position":{"x":180,"y":370},"data":{"message":"Ваш тестовый билет готов."}}
+  ],
+  "edges":[{"id":"first","source":"welcome","target":"ticket","label":"btn == 'Начать'"},{"id":"second","source":"ticket","target":"finish","label":"payment_status == 'paid'"}]
+}
